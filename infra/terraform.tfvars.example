@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is git-ignored.
+aws_region        = "us-east-1"
+project_name      = "pulse-api"
+github_repository = "Umairbhai07/aws-serverless-cicd-pipeline"
+
+# Set to false if your account already has the GitHub OIDC provider
+# (for example, created by the terraform-aws-infrastructure repo).
+create_github_oidc_provider = true
