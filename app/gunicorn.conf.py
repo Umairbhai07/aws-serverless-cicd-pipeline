@@ -10,3 +10,7 @@ graceful_timeout = 20
 accesslog = "-"
 errorlog = "-"
 loglevel = os.getenv("LOG_LEVEL", "info").lower()
+
+# The control socket lives in $HOME, which is read-only in these containers
+# (and not needed: the orchestrator manages the process).
+control_socket_disable = True
